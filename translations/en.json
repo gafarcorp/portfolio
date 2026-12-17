@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "title": "Abdougafar Badanaegougnon | AI/ML Engineer & Python Developer",
+    "description": "Portfolio of Abdougafar Badanaegougnon, AI/ML engineer and Python developer: NLP, computer vision, MLOps and explainable machine learning. Open to freelance, on-site and full-time roles.",
+    "project_suffix": "Abdougafar Badanaegougnon"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "availability": "Availability",
+    "contact": "Contact",
+    "menu": "Open or close the menu",
+    "theme": "Switch between light and dark mode",
+    "skip": "Skip to main content",
+    "home_aria": "Abdougafar Badanaegougnon, back to the top of the home page",
+    "lang_label": "Language",
+    "main_nav": "Main navigation"
+  },
+  "hero": {
+    "status": "Open to freelance, on-site and full-time roles",
+    "role": "AI/ML Engineer | Python Developer",
+    "headline": "I build machine learning systems that go from raw data to production.",
+    "intro": "MCA candidate in AI & Machine Learning with a cybersecurity background. I work on NLP, computer vision and anomaly detection, and I deliver models with what they need to run for real: explainability, experiment tracking, APIs and containers.",
+    "cta_projects": "View my projects",
+    "cta_cv": "Download my CV",
+    "cta_contact": "Contact me",
+    "photo_alt": "Portrait of Abdougafar Badanaegougnon",
+    "github": "GitHub profile",
+    "linkedin": "LinkedIn profile",
+    "stack_label": "Core tools"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "About me",
+    "paragraphs": [
+      "I'm an AI/ML engineer and Python developer. I'm completing a Master of Computer Applications in AI & Machine Learning at JAIN (Deemed to be University) in Bangalore, on top of a bachelor's degree in cybersecurity from the University of Kara in Togo and hands-on work in networks, web development and security since 2023.",
+      "My projects follow the whole machine learning lifecycle: collecting data, engineering features, training and comparing models, explaining their predictions and serving them behind an API. I use SHAP and Integrated Gradients because a model that cannot be explained is hard to trust, and MLflow, DVC and Docker so that results can be reproduced.",
+      "My security background shapes how I work. I like problems with real stakes, from triaging software vulnerabilities to detecting machine failures or protecting children online. I'm looking for a role or freelance project where I can build and deploy practical AI systems."
+    ],
+    "highlights": [
+      {
+        "title": "End-to-end machine learning",
+        "text": "From data collection and feature engineering to evaluation and deployment."
+      },
+      {
+        "title": "MLOps mindset",
+        "text": "Experiment tracking, data versioning, APIs, containers and CI/CD."
+      },
+      {
+        "title": "Explainable and secure",
+        "text": "SHAP, Integrated Gradients and a cybersecurity foundation."
+      }
+    ],
+    "facts": [
+      {"label": "Based in", "value": "Bangalore, India"},
+      {"label": "Education", "value": "MCA in AI & ML, expected 2027"},
+      {"label": "Languages", "value": "French (native), English (professional)"},
+      {"label": "Mobility", "value": "Open to relocation and remote work"}
+    ]
+  },
+  "skills": {
+    "kicker": "Skills",
+    "title": "Technical skills",
+    "subtitle": "Tools and methods I have used in projects and professional work.",
+    "categories": {
+      "languages": "Programming languages",
+      "ml": "Machine learning",
+      "dl": "Deep learning",
+      "nlp": "Natural language processing",
+      "cv": "Computer vision",
+      "data": "Data science and analytics",
+      "backend": "Backend development",
+      "databases": "Databases",
+      "mlops": "MLOps and deployment",
+      "tools": "Developer tools",
+      "security": "Security and networking"
+    }
+  },
+  "projects": {
+    "kicker": "Projects",
+    "title": "Featured projects",
+    "subtitle": "Selected work across NLP, MLOps, computer vision and applied research.",
+    "case_study": "View case study",
+    "back": "Back to all projects",
+    "problem": "The problem",
+    "contribution": "My contribution",
+    "features": "Key features",
+    "value": "Technical value",
+    "results": "Results",
+    "stack": "Tech stack",
+    "repo": "Source code",
+    "repos": "My GitHub repositories",
+    "demo": "Live demo",
+    "paper": "Read the paper",
+    "illustration": "Illustration for the project: {title}",
+    "more_github": "More repositories on GitHub",
+    "others": "Other projects"
+  },
+  "experience": {
+    "kicker": "Background",
+    "title": "Experience and education",
+    "work_title": "Professional experience",
+    "education_title": "Education",
+    "certs_title": "Certifications",
+    "publication_title": "Publication",
+    "events_title": "Conferences",
+    "items": [
+      {
+        "role": "Freelance Web Application Developer",
+        "org": "Creative Web",
+        "location": "Lomé, Togo",
+        "period": "Aug 2023 – Aug 2025",
+        "bullets": [
+          "Designed and built dynamic PHP web applications tailored to each client's requirements.",
+          "Optimized applications for performance and maintainability.",
+          "Worked directly with clients through every phase of the development cycle."
+        ]
+      },
+      {
+        "role": "Cybersecurity and Network Security Intern",
+        "org": "ANID, National Identification Agency",
+        "location": "Togo",
+        "period": "Apr 2024 – Feb 2025",
+        "bullets": [
+          "Assessed newly published vulnerabilities (CVE) and evaluated the associated threats.",
+          "Supported ISO 27001 compliance activities and cybersecurity resilience projects.",
+          "Helped configure and secure network information systems.",
+          "Wrote technical documentation and procedures, and worked with cross-functional teams to strengthen the organization's security posture."
+        ]
+      },
+      {
+        "role": "Network Engineering Intern",
+        "org": "NG-STARs",
+        "location": "Togo",
+        "period": "Oct 2023 – Jan 2024",
+        "bullets": [
+          "Took part in setting up enterprise networks and a voice-over-IP infrastructure.",
+          "Supported IT infrastructure audits and maintenance.",
+          "Configured network monitoring and management tools.",
+          "Provided advanced technical support to enterprise users."
+        ]
+      },
+      {
+        "role": "IT Support and PHP Developer",
+        "org": "Hotel la Douceur",
+        "location": "Togo",
+        "period": "Jan 2023 – Aug 2023",
+        "bullets": [
+          "Provided level-1 application support.",
+          "Maintained the hotel's administration software and contributed to application development.",
+          "Tracked inventory and produced daily operational analysis."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Computer Applications (MCA), AI & Machine Learning",
+        "school": "JAIN (Deemed to be University)",
+        "location": "Bangalore, India",
+        "period": "2025 – 2027 (expected)"
+      },
+      {
+        "degree": "Bachelor's degree in Cybersecurity",
+        "school": "University of Kara",
+        "location": "Kara, Togo",
+        "period": "2020 – 2023"
+      }
+    ],
+    "certs": [
+      {"name": "Machine Learning with Python: Foundations", "issuer": "LinkedIn", "date": "Apr 2026"},
+      {"name": "Python Data Structures and Algorithms", "issuer": "LinkedIn", "date": "Nov 2025"},
+      {"name": "Fundamentals of Artificial Intelligence", "issuer": "Jain Group of Institutions", "date": "Oct 2025"},
+      {"name": "Network Architecture", "issuer": "Jain Group of Institutes", "date": "Oct 2025"},
+      {"name": "Ordered Data Structures", "issuer": "University of Illinois Urbana-Champaign", "date": "Oct 2025"},
+      {"name": "Artificial Intelligence Foundations: Thinking Machines", "issuer": "LinkedIn", "date": ""},
+      {"name": "Machine Learning with Python", "issuer": "Great Learning Academy", "date": ""}
+    ],
+    "publication": {
+      "title": "To Integrate the System with Popular Gaming Platforms and Social Media Apps Ensuring Comprehensive Coverage of Children's Online Activities",
+      "authors": "Badanaegougnon A., Ashraf K., Mouhammed N. H., Bremnavas I.",
+      "venue": "Zenodo (open access), 2026",
+      "link": "Read the paper",
+      "doi_label": "DOI"
+    },
+    "events": [
+      {
+        "name": "International Conference on AI-Driven Innovations and Applications (IC-AIDA 2026)",
+        "detail": "Participant. JAIN (Deemed to be University), 10–11 April 2026, with the IEEE Computational Intelligence Society."
+      }
+    ]
+  },
+  "availability": {
+    "kicker": "Availability",
+    "title": "Professional availability",
+    "intro": "I'm open to the arrangements below and happy to discuss what fits your project or team.",
+    "status": "Open to opportunities",
+    "cards": [
+      {
+        "title": "Freelance",
+        "text": "Project-based work: machine learning prototypes, NLP and computer vision, Python backends and APIs."
+      },
+      {
+        "title": "On-site",
+        "text": "Open to on-site positions, including relocation."
+      },
+      {
+        "title": "Full-time",
+        "text": "Looking for AI/ML engineer, Python developer and data science roles."
+      }
+    ],
+    "remote": "Remote work is also possible.",
+    "cv_title": "Download my CV",
+    "cv_en": "CV in English (PDF)",
+    "cv_fr": "CV in French (PDF)"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Get in touch",
+    "intro": "Have a project or an opening in mind? Send me a message and I'll reply by email.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "topic": "What is this about?",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "privacy": "Your details are only used to reply to your message.",
+      "topics": {
+        "freelance": "A freelance project",
+        "fulltime": "A full-time role",
+        "onsite": "An on-site role",
+        "other": "Something else"
+      }
+    },
+    "success": "Thank you! Your message has been sent. I'll get back to you by email.",
+    "unavailable": "The contact form is temporarily unavailable. Please email me directly at {email}.",
+    "send_failed": "Your message could not be sent. Please try again later or email me directly at {email}.",
+    "spam": "This submission looks automated. Please wait a few seconds, then try again.",
+    "errors": {
+      "name_required": "Please enter your name.",
+      "name_len": "Your name must be between 2 and 100 characters.",
+      "email_required": "Please enter your email address.",
+      "email_invalid": "Please enter a valid email address.",
+      "topic_invalid": "Please choose a topic from the list.",
+      "message_required": "Please write a message.",
+      "message_len": "Your message must be between 10 and 3000 characters.",
+      "csrf": "Your session expired. Please reload the page and try again."
+    }
+  },
+  "footer": {
+    "rights": "© {year} Abdougafar BADANAEGOUGNON",
+    "built": "Built with Flask",
+    "top": "Back to top"
+  },
+  "errors": {
+    "home": "Back to the home page",
+    "404_title": "Page not found",
+    "404_text": "The page you are looking for does not exist or has moved.",
+    "429_title": "Too many requests",
+    "429_text": "You have sent too many requests. Please wait a while and try again.",
+    "500_title": "Something went wrong",
+    "500_text": "An unexpected error occurred. Please try again later."
+  }
+}

@@ -1,0 +1,7 @@
+{% macro chips(items, limit=None) -%}
+<ul class="chip-list list-unstyled mb-0">
+  {%- for item in (items[:limit] if limit else items) %}
+  <li class="chip">{{ item }}</li>
+  {%- endfor %}
+</ul>
+{%- endmacro %}

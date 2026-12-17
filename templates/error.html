@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section error-page">
+  <div class="container text-center">
+    <p class="error-code">{{ code }}</p>
+    <h1 class="h2">{{ heading }}</h1>
+    <p class="lead text-muted-soft">{{ text }}</p>
+    <a class="btn btn-brand mt-3" href="{{ url_for('main.home') }}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {{ t('errors.home') }}</a>
+  </div>
+</section>
+{% endblock %}

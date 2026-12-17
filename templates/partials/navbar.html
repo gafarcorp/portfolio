@@ -1,0 +1,36 @@
+<header class="site-header">
+  <nav class="navbar navbar-expand-xl" aria-label="{{ t('nav.main_nav') }}">
+    <div class="container">
+      <a class="navbar-brand" href="{{ url_for('main.home') }}" aria-label="{{ t('nav.home_aria') }}">
+        <span class="brand-mark" aria-hidden="true">{{ site.initials }}</span>
+        <span class="brand-name d-none d-md-inline">{{ site.short_name }}</span>
+      </a>
+
+      <div class="nav-controls d-flex align-items-center gap-2 ms-auto ms-xl-0 order-xl-last">
+        <div class="lang-switch" role="group" aria-label="{{ t('nav.lang_label') }}">
+          {% for code in langs %}
+          <a class="lang-switch__item{% if code == lang %} is-active{% endif %}"
+             href="{{ switch_url(code) }}" hreflang="{{ code }}" lang="{{ code }}"
+             {% if code == lang %}aria-current="true"{% endif %}>{{ locale_names[code] }}</a>
+          {% endfor %}
+        </div>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="{{ t('nav.theme') }}">
+          <i class="bi bi-moon-stars icon-moon" aria-hidden="true"></i>
+          <i class="bi bi-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn d-xl-none" type="button" data-bs-toggle="collapse" data-bs-target="#nav-menu"
+                aria-controls="nav-menu" aria-expanded="false" aria-label="{{ t('nav.menu') }}">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="nav-menu">
+        <ul class="navbar-nav mx-xl-auto">
+          {% for key in ['about', 'skills', 'projects', 'experience', 'availability', 'contact'] %}
+          <li class="nav-item"><a class="nav-link" href="{{ url_for('main.home', _anchor=key) }}">{{ t('nav.' ~ key) }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

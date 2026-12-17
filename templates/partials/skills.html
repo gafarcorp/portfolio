@@ -1,0 +1,20 @@
+{% from 'macros.html' import chips %}
+<section class="section section--alt" id="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__kicker">{{ t('skills.kicker') }}</p>
+      <h2 id="skills-title">{{ t('skills.title') }}</h2>
+      <p class="section__sub">{{ t('skills.subtitle') }}</p>
+    </header>
+    <div class="row g-3">
+      {% for category in skills %}
+      <div class="col-md-6 col-xl-4 reveal">
+        <div class="card-soft skill-card h-100">
+          <h3 class="skill-card__title"><i class="bi {{ category.icon }}" aria-hidden="true"></i> {{ category.label }}</h3>
+          {{ chips(category['items']) }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+# Render "Blueprint": lets Render create the service from this file.
+# Dashboard > New > Blueprint > pick your repository.
+services:
+  - type: web
+    name: portfolio
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn wsgi:app -c gunicorn.conf.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SITE_URL
+        sync: false        # you type it in the dashboard, e.g. https://portfolio-xxxx.onrender.com
+      - key: MAIL_PROVIDER
+        value: resend      # free Render web services block SMTP, so use an HTTP mail API
+      - key: MAIL_API_KEY
+        sync: false
+      - key: MAIL_SENDER
+        value: Portfolio <onboarding@resend.dev>
+      - key: CONTACT_RECIPIENT
+        value: gafarbadana@outlook.com

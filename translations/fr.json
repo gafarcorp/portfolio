@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "title": "Abdougafar Badanaegougnon | Ingénieur IA/ML et développeur Python",
+    "description": "Portfolio d'Abdougafar Badanaegougnon, ingénieur IA/ML et développeur Python : NLP, vision par ordinateur, MLOps et machine learning explicable. Ouvert aux missions freelance, aux postes sur site et à temps plein.",
+    "project_suffix": "Abdougafar Badanaegougnon"
+  },
+  "nav": {
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experience": "Parcours",
+    "availability": "Disponibilité",
+    "contact": "Contact",
+    "menu": "Ouvrir ou fermer le menu",
+    "theme": "Basculer entre le mode clair et le mode sombre",
+    "skip": "Aller au contenu principal",
+    "home_aria": "Abdougafar Badanaegougnon, retour en haut de la page d'accueil",
+    "lang_label": "Langue",
+    "main_nav": "Navigation principale"
+  },
+  "hero": {
+    "status": "Ouvert au freelance, aux postes sur site et à temps plein",
+    "role": "Ingénieur IA/ML | Développeur Python",
+    "headline": "Je conçois des systèmes de machine learning, de la donnée brute jusqu'à la production.",
+    "intro": "Candidat au MCA en IA et machine learning, avec une formation en cybersécurité. Je travaille sur le NLP, la vision par ordinateur et la détection d'anomalies, et je livre des modèles avec ce qu'il faut pour tourner en conditions réelles : explicabilité, suivi d'expériences, API et conteneurs.",
+    "cta_projects": "Voir mes projets",
+    "cta_cv": "Télécharger mon CV",
+    "cta_contact": "Me contacter",
+    "photo_alt": "Portrait d'Abdougafar Badanaegougnon",
+    "github": "Profil GitHub",
+    "linkedin": "Profil LinkedIn",
+    "stack_label": "Outils principaux"
+  },
+  "about": {
+    "kicker": "À propos",
+    "title": "À propos de moi",
+    "paragraphs": [
+      "Je suis ingénieur IA/ML et développeur Python. Je termine un Master of Computer Applications en IA et machine learning à JAIN (Deemed to be University) à Bangalore, après une licence en cybersécurité à l'Université de Kara au Togo et une expérience concrète en réseaux, développement web et sécurité depuis 2023.",
+      "Mes projets couvrent tout le cycle de vie du machine learning : collecte des données, ingénierie des variables, entraînement et comparaison de modèles, explication des prédictions et mise à disposition via une API. J'utilise SHAP et Integrated Gradients parce qu'un modèle qu'on ne peut pas expliquer inspire peu confiance, et MLflow, DVC et Docker pour que les résultats soient reproductibles.",
+      "Ma formation en sécurité influence ma façon de travailler. J'aime les problèmes à fort enjeu, du tri des vulnérabilités logicielles à la détection de pannes de machines ou à la protection des enfants en ligne. Je cherche un poste ou une mission freelance où construire et déployer des systèmes d'IA concrets."
+    ],
+    "highlights": [
+      {
+        "title": "Machine learning de bout en bout",
+        "text": "De la collecte des données et de l'ingénierie des variables jusqu'à l'évaluation et au déploiement."
+      },
+      {
+        "title": "Culture MLOps",
+        "text": "Suivi d'expériences, versionnage des données, API, conteneurs et CI/CD."
+      },
+      {
+        "title": "Explicable et sûr",
+        "text": "SHAP, Integrated Gradients et des bases solides en cybersécurité."
+      }
+    ],
+    "facts": [
+      {"label": "Basé à", "value": "Bangalore, Inde"},
+      {"label": "Formation", "value": "MCA en IA et ML, diplôme prévu en 2027"},
+      {"label": "Langues", "value": "Français (langue maternelle), anglais (professionnel)"},
+      {"label": "Mobilité", "value": "Ouvert à la relocalisation et au télétravail"}
+    ]
+  },
+  "skills": {
+    "kicker": "Compétences",
+    "title": "Compétences techniques",
+    "subtitle": "Les outils et méthodes que j'ai utilisés dans mes projets et mon travail.",
+    "categories": {
+      "languages": "Langages de programmation",
+      "ml": "Machine learning",
+      "dl": "Deep learning",
+      "nlp": "Traitement automatique du langage",
+      "cv": "Vision par ordinateur",
+      "data": "Science et analyse de données",
+      "backend": "Développement backend",
+      "databases": "Bases de données",
+      "mlops": "MLOps et déploiement",
+      "tools": "Outils de développement",
+      "security": "Sécurité et réseaux"
+    }
+  },
+  "projects": {
+    "kicker": "Projets",
+    "title": "Projets phares",
+    "subtitle": "Une sélection de travaux en NLP, MLOps, vision par ordinateur et recherche appliquée.",
+    "case_study": "Voir l'étude de cas",
+    "back": "Retour à tous les projets",
+    "problem": "Le problème",
+    "contribution": "Ma contribution",
+    "features": "Fonctionnalités clés",
+    "value": "Intérêt technique",
+    "results": "Résultats",
+    "stack": "Technologies",
+    "repo": "Code source",
+    "repos": "Mes dépôts GitHub",
+    "demo": "Démo en ligne",
+    "paper": "Lire l'article",
+    "illustration": "Illustration du projet : {title}",
+    "more_github": "Plus de dépôts sur GitHub",
+    "others": "Autres projets"
+  },
+  "experience": {
+    "kicker": "Parcours",
+    "title": "Expérience et formation",
+    "work_title": "Expérience professionnelle",
+    "education_title": "Formation",
+    "certs_title": "Certifications",
+    "publication_title": "Publication",
+    "events_title": "Conférences",
+    "items": [
+      {
+        "role": "Développeur d'applications web freelance",
+        "org": "Creative Web",
+        "location": "Lomé, Togo",
+        "period": "août 2023 – août 2025",
+        "bullets": [
+          "Conception et développement d'applications web dynamiques en PHP, adaptées aux besoins de chaque client.",
+          "Optimisation des applications pour la performance et la maintenabilité.",
+          "Travail direct avec les clients à chaque étape du cycle de développement."
+        ]
+      },
+      {
+        "role": "Stagiaire en cybersécurité et sécurité des réseaux",
+        "org": "ANID, Agence Nationale d'Identification",
+        "location": "Togo",
+        "period": "avr. 2024 – févr. 2025",
+        "bullets": [
+          "Évaluation des vulnérabilités nouvellement publiées (CVE) et des menaces associées.",
+          "Appui aux activités de conformité ISO 27001 et aux projets de résilience en cybersécurité.",
+          "Contribution à la configuration et à la sécurisation des systèmes d'information réseau.",
+          "Rédaction de documentation et de procédures techniques, et collaboration avec des équipes transverses pour renforcer la posture de sécurité de l'organisation."
+        ]
+      },
+      {
+        "role": "Stagiaire en ingénierie réseau",
+        "org": "NG-STARs",
+        "location": "Togo",
+        "period": "oct. 2023 – janv. 2024",
+        "bullets": [
+          "Participation à la mise en place de réseaux d'entreprise et d'une infrastructure de voix sur IP.",
+          "Appui aux audits et à la maintenance de l'infrastructure informatique.",
+          "Configuration d'outils de supervision et de gestion réseau.",
+          "Support technique avancé auprès des utilisateurs en entreprise."
+        ]
+      },
+      {
+        "role": "Support informatique et développeur PHP",
+        "org": "Hôtel la Douceur",
+        "location": "Togo",
+        "period": "janv. 2023 – août 2023",
+        "bullets": [
+          "Support applicatif de niveau 1.",
+          "Maintenance du logiciel d'administration de l'hôtel et participation au développement d'applications.",
+          "Suivi des stocks et analyse quotidienne de l'activité."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Computer Applications (MCA), IA et machine learning",
+        "school": "JAIN (Deemed to be University)",
+        "location": "Bangalore, Inde",
+        "period": "2025 – 2027 (prévu)"
+      },
+      {
+        "degree": "Licence en cybersécurité",
+        "school": "Université de Kara",
+        "location": "Kara, Togo",
+        "period": "2020 – 2023"
+      }
+    ],
+    "certs": [
+      {"name": "Machine Learning with Python: Foundations", "issuer": "LinkedIn", "date": "avr. 2026"},
+      {"name": "Python Data Structures and Algorithms", "issuer": "LinkedIn", "date": "nov. 2025"},
+      {"name": "Fundamentals of Artificial Intelligence", "issuer": "Jain Group of Institutions", "date": "oct. 2025"},
+      {"name": "Network Architecture", "issuer": "Jain Group of Institutes", "date": "oct. 2025"},
+      {"name": "Ordered Data Structures", "issuer": "University of Illinois Urbana-Champaign", "date": "oct. 2025"},
+      {"name": "Artificial Intelligence Foundations: Thinking Machines", "issuer": "LinkedIn", "date": ""},
+      {"name": "Machine Learning with Python", "issuer": "Great Learning Academy", "date": ""}
+    ],
+    "publication": {
+      "title": "To Integrate the System with Popular Gaming Platforms and Social Media Apps Ensuring Comprehensive Coverage of Children's Online Activities",
+      "authors": "Badanaegougnon A., Ashraf K., Mouhammed N. H., Bremnavas I.",
+      "venue": "Zenodo (accès libre), 2026",
+      "link": "Lire l'article",
+      "doi_label": "DOI"
+    },
+    "events": [
+      {
+        "name": "International Conference on AI-Driven Innovations and Applications (IC-AIDA 2026)",
+        "detail": "Participant. JAIN (Deemed to be University), 10 et 11 avril 2026, en association avec l'IEEE Computational Intelligence Society."
+      }
+    ]
+  },
+  "availability": {
+    "kicker": "Disponibilité",
+    "title": "Disponibilité professionnelle",
+    "intro": "Je suis ouvert aux formules ci-dessous et heureux d'échanger sur ce qui convient à votre projet ou à votre équipe.",
+    "status": "Ouvert aux opportunités",
+    "cards": [
+      {
+        "title": "Freelance",
+        "text": "Missions ponctuelles : prototypes de machine learning, NLP et vision par ordinateur, backends et API Python."
+      },
+      {
+        "title": "Sur site",
+        "text": "Ouvert aux postes sur site, y compris avec relocalisation."
+      },
+      {
+        "title": "Temps plein",
+        "text": "À la recherche de postes d'ingénieur IA/ML, de développeur Python et de data scientist."
+      }
+    ],
+    "remote": "Le télétravail est aussi possible.",
+    "cv_title": "Télécharger mon CV",
+    "cv_en": "CV en anglais (PDF)",
+    "cv_fr": "CV en français (PDF)"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Me contacter",
+    "intro": "Un projet ou un poste en tête ? Envoyez-moi un message, je vous répondrai par e-mail.",
+    "email": "E-mail",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "form": {
+      "name": "Votre nom",
+      "email": "Votre e-mail",
+      "topic": "Quel est le sujet ?",
+      "message": "Message",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours…",
+      "privacy": "Vos informations servent uniquement à répondre à votre message.",
+      "topics": {
+        "freelance": "Un projet freelance",
+        "fulltime": "Un poste à temps plein",
+        "onsite": "Un poste sur site",
+        "other": "Autre sujet"
+      }
+    },
+    "success": "Merci ! Votre message a bien été envoyé. Je vous répondrai par e-mail.",
+    "unavailable": "Le formulaire de contact est momentanément indisponible. Écrivez-moi directement à {email}.",
+    "send_failed": "Votre message n'a pas pu être envoyé. Réessayez plus tard ou écrivez-moi directement à {email}.",
+    "spam": "Cet envoi semble automatisé. Patientez quelques secondes, puis réessayez.",
+    "errors": {
+      "name_required": "Veuillez saisir votre nom.",
+      "name_len": "Votre nom doit comporter entre 2 et 100 caractères.",
+      "email_required": "Veuillez saisir votre adresse e-mail.",
+      "email_invalid": "Veuillez saisir une adresse e-mail valide.",
+      "topic_invalid": "Veuillez choisir un sujet dans la liste.",
+      "message_required": "Veuillez écrire un message.",
+      "message_len": "Votre message doit comporter entre 10 et 3000 caractères.",
+      "csrf": "Votre session a expiré. Rechargez la page et réessayez."
+    }
+  },
+  "footer": {
+    "rights": "© {year} Abdougafar BADANAEGOUGNON",
+    "built": "Réalisé avec Flask",
+    "top": "Retour en haut"
+  },
+  "errors": {
+    "home": "Retour à l'accueil",
+    "404_title": "Page introuvable",
+    "404_text": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "429_title": "Trop de requêtes",
+    "429_text": "Vous avez envoyé trop de requêtes. Patientez un moment avant de réessayer.",
+    "500_title": "Une erreur est survenue",
+    "500_text": "Une erreur inattendue s'est produite. Veuillez réessayer plus tard."
+  }
+}

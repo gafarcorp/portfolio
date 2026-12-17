@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% from 'macros.html' import chips %}
+{% block content %}
+<article class="section project-page">
+  <div class="container">
+    <nav class="mb-4" aria-label="breadcrumb">
+      <a class="link-brand" href="{{ url_for('main.home', _anchor='projects') }}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {{ t('projects.back') }}</a>
+    </nav>
+
+    <header class="project-page__head">
+      <p class="section__kicker">{{ t('projects.kicker') }}</p>
+      <h1 class="project-page__title">{{ project.title }}</h1>
+      <p class="project-page__tagline">{{ project.tagline }}</p>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        {% if project.repo %}
+        <a class="btn btn-brand" href="{{ project.repo }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> {{ t('projects.repo') }}</a>
+        {% else %}
+        <a class="btn btn-brand" href="{{ site.github_repos }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> {{ t('projects.repos') }}</a>
+        {% endif %}
+        {% if project.demo %}
+        <a class="btn btn-outline-brand" href="{{ project.demo }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> {{ t('projects.demo') }}</a>
+        {% endif %}
+        {% if project.paper %}
+        <a class="btn btn-outline-brand" href="{{ project.paper }}" target="_blank" rel="noopener noreferrer"><i class="bi bi-journal-text" aria-hidden="true"></i> {{ t('projects.paper') }}</a>
+        {% endif %}
+      </div>
+    </header>
+
+    <img class="project-page__img card-soft" src="{{ url_for('static', filename=project.image, v=asset_v) }}" width="1280" height="720"
+         alt="{{ t('projects.illustration', title=project.title) }}" decoding="async">
+
+    <div class="row g-5 mt-1">
+      <div class="col-lg-8">
+        <section class="detail-block">
+          <h2 class="h5">{{ t('projects.problem') }}</h2>
+          <p>{{ project.problem }}</p>
+        </section>
+        <section class="detail-block">
+          <h2 class="h5">{{ t('projects.contribution') }}</h2>
+          <p>{{ project.contribution }}</p>
+        </section>
+        <section class="detail-block">
+          <h2 class="h5">{{ t('projects.features') }}</h2>
+          <ul class="check-list">
+            {% for feature in project.features %}<li>{{ feature }}</li>{% endfor %}
+          </ul>
+        </section>
+        <section class="detail-block">
+          <h2 class="h5">{{ t('projects.value') }}</h2>
+          <p>{{ project.technical_value }}</p>
+        </section>
+      </div>
+      <aside class="col-lg-4">
+        {% if project.results %}
+        <section class="card-soft side-block">
+          <h2 class="h6">{{ t('projects.results') }}</h2>
+          <ul class="list-unstyled mb-0 result-list">
+            {% for result in project.results %}<li><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> {{ result }}</li>{% endfor %}
+          </ul>
+        </section>
+        {% endif %}
+        <section class="card-soft side-block">
+          <h2 class="h6">{{ t('projects.stack') }}</h2>
+          {{ chips(project.tech) }}
+        </section>
+      </aside>
+    </div>
+
+    <section class="mt-5" aria-labelledby="others-title">
+      <h2 class="h5 mb-3" id="others-title">{{ t('projects.others') }}</h2>
+      <div class="row g-3">
+        {% for other in others[:3] %}
+        <div class="col-md-4">
+          <a class="card-soft other-card d-block h-100" href="{{ url_for('main.project', slug=other.slug) }}">
+            <strong>{{ other.title }}</strong>
+            <span class="text-muted-soft d-block mt-1">{{ other.tagline }}</span>
+          </a>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+</article>
+{% endblock %}

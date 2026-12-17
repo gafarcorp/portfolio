@@ -1,0 +1,36 @@
+<section class="section" id="availability" aria-labelledby="availability-title">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__kicker">{{ t('availability.kicker') }}</p>
+      <h2 id="availability-title">{{ t('availability.title') }}</h2>
+      <p class="section__sub">{{ t('availability.intro') }}</p>
+    </header>
+    {% set icons = ['bi-laptop', 'bi-building', 'bi-briefcase'] %}
+    {% set flags = [site.availability.freelance, site.availability.onsite, site.availability.fulltime] %}
+    <div class="row g-3">
+      {% for card in t('availability.cards') %}
+      {% if flags[loop.index0] %}
+      <div class="col-md-4 reveal">
+        <div class="card-soft availability-card h-100">
+          <span class="availability-card__icon"><i class="bi {{ icons[loop.index0] }}" aria-hidden="true"></i></span>
+          <p class="status-pill status-pill--small"><span class="status-dot" aria-hidden="true"></span>{{ t('availability.status') }}</p>
+          <h3 class="h5">{{ card.title }}</h3>
+          <p class="mb-0 text-muted-soft">{{ card.text }}</p>
+        </div>
+      </div>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% if site.availability.remote %}
+    <p class="mt-3 mb-0 reveal"><i class="bi bi-wifi" aria-hidden="true"></i> {{ t('availability.remote') }}</p>
+    {% endif %}
+
+    <div class="cv-downloads reveal">
+      <h3 class="h6 mb-3">{{ t('availability.cv_title') }}</h3>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-outline-brand" href="{{ cv_url('en') }}"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> {{ t('availability.cv_en') }}</a>
+        <a class="btn btn-outline-brand" href="{{ cv_url('fr') }}"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> {{ t('availability.cv_fr') }}</a>
+      </div>
+    </div>
+  </div>
+</section>

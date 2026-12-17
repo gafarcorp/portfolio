@@ -1,0 +1,103 @@
+{
+  "name": "Abdougafar BADANAEGOUGNON",
+  "short_name": "Abdougafar Badanaegougnon",
+  "initials": "AB",
+  "email": "gafarbadana@outlook.com",
+  "github": "https://github.com/gafarcorp",
+  "github_repos": "https://github.com/gafarcorp?tab=repositories",
+  "linkedin": "https://www.linkedin.com/in/abdougafar-badanaegougnon-b56767232/",
+  "paper_url": "https://zenodo.org/records/20342455",
+  "paper_doi": "10.5281/zenodo.20342455",
+  "location": "Bangalore, India",
+  "availability": {
+    "freelance": true,
+    "onsite": true,
+    "fulltime": true,
+    "remote": true,
+    "relocation": true
+  },
+  "cv_files": {
+    "en": "Abdougafar_Badanaegougnon_CV_EN.pdf",
+    "fr": "Abdougafar_Badanaegougnon_CV_FR.pdf"
+  },
+  "hero_stack": ["Python", "PyTorch", "scikit-learn", "XGBoost", "OpenCV", "FastAPI", "Docker", "MLflow"],
+  "contact_topics": ["freelance", "fulltime", "onsite", "other"],
+  "skills": [
+    {
+      "id": "languages",
+      "icon": "bi-code-slash",
+      "items": ["Python", "SQL", "Java", "PHP", "JavaScript", "Bash", "HTML/CSS"]
+    },
+    {
+      "id": "ml",
+      "icon": "bi-bar-chart-line",
+      "items": [
+        "scikit-learn", "XGBoost", "Random Forest", "SVM", "Logistic Regression",
+        {"en": "Feature engineering", "fr": "Ingénierie des variables"},
+        {"en": "Model evaluation", "fr": "Évaluation de modèles"},
+        "SHAP", "LIME"
+      ]
+    },
+    {
+      "id": "dl",
+      "icon": "bi-diagram-3",
+      "items": ["PyTorch", "TensorFlow", "CNN", "Transformers (BERT)", "Integrated Gradients"]
+    },
+    {
+      "id": "nlp",
+      "icon": "bi-chat-square-text",
+      "items": [
+        "Transformers (BERT)", "NLTK", "TF-IDF",
+        {"en": "Text classification", "fr": "Classification de texte"}
+      ]
+    },
+    {
+      "id": "cv",
+      "icon": "bi-camera-video",
+      "items": [
+        "OpenCV", "MOG2",
+        {"en": "Optical flow", "fr": "Flux optique"},
+        {"en": "Image classification", "fr": "Classification d'images"}
+      ]
+    },
+    {
+      "id": "data",
+      "icon": "bi-table",
+      "items": [
+        "Pandas", "NumPy", "Matplotlib",
+        {"en": "Exploratory data analysis", "fr": "Analyse exploratoire"},
+        {"en": "Time-series features", "fr": "Variables de séries temporelles"}
+      ]
+    },
+    {
+      "id": "backend",
+      "icon": "bi-hdd-network",
+      "items": ["FastAPI", "Flask", "Pydantic", "REST APIs"]
+    },
+    {
+      "id": "databases",
+      "icon": "bi-database",
+      "items": ["PostgreSQL", "MySQL"]
+    },
+    {
+      "id": "mlops",
+      "icon": "bi-boxes",
+      "items": ["Docker", "MLflow", "DVC", "GitHub Actions (CI/CD)", "Kubernetes", "AWS ECR / EKS", "Streamlit", "Gradio"]
+    },
+    {
+      "id": "tools",
+      "icon": "bi-terminal",
+      "items": ["Git / GitHub", "Linux (Ubuntu, Debian, Kali)", "Bash"]
+    },
+    {
+      "id": "security",
+      "icon": "bi-shield-lock",
+      "items": [
+        {"en": "Vulnerability assessment (CVE)", "fr": "Évaluation de vulnérabilités (CVE)"},
+        {"en": "Network security", "fr": "Sécurité réseau"},
+        "ISO 27001",
+        "TCP/IP", "VLAN", "DNS / DHCP"
+      ]
+    }
+  ]
+}

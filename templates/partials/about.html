@@ -1,0 +1,36 @@
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__kicker">{{ t('about.kicker') }}</p>
+      <h2 id="about-title">{{ t('about.title') }}</h2>
+    </header>
+    <div class="row g-5">
+      <div class="col-lg-7 reveal">
+        {% for paragraph in t('about.paragraphs') %}
+        <p class="about__text">{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+      <div class="col-lg-5 reveal">
+        <dl class="facts card-soft">
+          {% for fact in t('about.facts') %}
+          <div class="facts__row">
+            <dt>{{ fact.label }}</dt>
+            <dd>{{ fact.value }}</dd>
+          </div>
+          {% endfor %}
+        </dl>
+      </div>
+    </div>
+    <div class="row g-3 mt-4">
+      {% for item in t('about.highlights') %}
+      <div class="col-md-4 reveal">
+        <div class="card-soft highlight h-100">
+          <span class="highlight__num" aria-hidden="true">0{{ loop.index }}</span>
+          <h3 class="h6">{{ item.title }}</h3>
+          <p class="mb-0 text-muted-soft">{{ item.text }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

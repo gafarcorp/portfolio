@@ -1,0 +1,5 @@
+# Only needed on your own computer: tests and CV generation.
+-r requirements.txt
+pytest==9.1.1
+reportlab==5.0.1
+pillow==13.0.0

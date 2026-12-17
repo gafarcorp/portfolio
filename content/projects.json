@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "cve-severity-prediction",
+    "icon": "bi-shield-exclamation",
+    "repo": "https://github.com/gafarcorp/cve-severity-predictors-update",
+    "demo": "",
+    "paper": "",
+    "tech": ["Python", "NLP", "TF-IDF", "BERT", "PyTorch", "scikit-learn", "XGBoost", "SHAP", "Integrated Gradients", "Streamlit", "NVD API"],
+    "en": {
+      "title": "Automated CVE Severity Prediction",
+      "tagline": "An NLP system that predicts the severity of software vulnerabilities from their text descriptions.",
+      "problem": "Security teams face a triage bottleneck: new vulnerabilities are published faster than analysts can read and rank them. This system predicts severity directly from the CVE text so that triage can start sooner.",
+      "contribution": "Designed and built the whole pipeline: data collection from the NVD API, NLP preprocessing, feature engineering with TF-IDF and fine-tuned BERT, training and comparison of four models, explainability analysis and a live dashboard.",
+      "features": [
+        "Data collection from the NVD API",
+        "TF-IDF and fine-tuned BERT feature engineering",
+        "Four models compared: Logistic Regression, Random Forest, XGBoost and BERT",
+        "Explainability with SHAP and Integrated Gradients",
+        "Live Streamlit dashboard for real-time severity prediction"
+      ],
+      "technical_value": "Comparing classical models and a fine-tuned transformer on the same data makes the trade-off between accuracy and cost visible, and the explainability layer shows which words drive each prediction. It combines my NLP work with my cybersecurity background.",
+      "results": ["94.4% test accuracy with the best model"]
+    },
+    "fr": {
+      "title": "Prédiction automatisée de la gravité des CVE",
+      "tagline": "Un système de NLP qui prédit la gravité des vulnérabilités logicielles à partir de leur description textuelle.",
+      "problem": "Les équipes de sécurité font face à un goulot d'étranglement : les nouvelles vulnérabilités sont publiées plus vite que les analystes ne peuvent les lire et les classer. Ce système prédit la gravité directement à partir du texte de la CVE pour que le tri puisse commencer plus tôt.",
+      "contribution": "J'ai conçu et réalisé toute la chaîne : collecte des données via l'API NVD, prétraitement NLP, ingénierie des variables avec TF-IDF et BERT affiné, entraînement et comparaison de quatre modèles, analyse d'explicabilité et tableau de bord en ligne.",
+      "features": [
+        "Collecte des données via l'API NVD",
+        "Ingénierie des variables avec TF-IDF et BERT affiné (fine-tuning)",
+        "Quatre modèles comparés : régression logistique, Random Forest, XGBoost et BERT",
+        "Explicabilité avec SHAP et Integrated Gradients",
+        "Tableau de bord Streamlit pour la prédiction de gravité en temps réel"
+      ],
+      "technical_value": "Comparer des modèles classiques et un transformer affiné sur les mêmes données rend visible le compromis entre précision et coût, et la couche d'explicabilité montre quels mots guident chaque prédiction. Ce projet réunit mon travail en NLP et ma formation en cybersécurité.",
+      "results": ["94,4 % de précision sur le jeu de test avec le meilleur modèle"]
+    }
+  },
+  {
+    "slug": "predictive-maintenance",
+    "icon": "bi-gear-wide-connected",
+    "repo": "",
+    "demo": "",
+    "paper": "",
+    "tech": ["Python", "PyTorch", "Isolation Forest", "XGBoost", "SHAP", "FastAPI", "Streamlit", "Docker"],
+    "en": {
+      "title": "Industrial Predictive Maintenance & Sensor Anomaly Detection",
+      "tagline": "Real-time condition monitoring that flags anomalies and estimates the remaining useful life of machines.",
+      "problem": "Unplanned machine failures are expensive and raw sensor streams are hard to read. This system turns sensor data into early warnings and a remaining-useful-life estimate.",
+      "contribution": "Built the system end to end: anomaly detection, remaining-useful-life prediction, the time-series feature pipeline, explainability and containerized deployment.",
+      "features": [
+        "Anomaly detection with a PyTorch and Isolation Forest ensemble",
+        "Remaining Useful Life prediction with an XGBoost regressor",
+        "Time-series features: rolling statistics, exponential moving average and lag features",
+        "Real-time SHAP explanations of the factors driving failure risk",
+        "Containerized FastAPI and Streamlit application running on Docker"
+      ],
+      "technical_value": "Pairing an unsupervised detector with a supervised regressor covers both unexpected fault patterns and gradual degradation, and SHAP turns the failure-risk score into something a maintenance team can act on.",
+      "results": []
+    },
+    "fr": {
+      "title": "Maintenance prédictive industrielle et détection d'anomalies sur capteurs",
+      "tagline": "Une surveillance en temps réel qui signale les anomalies et estime la durée de vie restante des machines.",
+      "problem": "Les pannes imprévues coûtent cher et les flux bruts de capteurs sont difficiles à lire. Ce système transforme les données de capteurs en alertes précoces et en estimation de durée de vie restante.",
+      "contribution": "J'ai réalisé le système de bout en bout : détection d'anomalies, prédiction de la durée de vie restante, pipeline de variables de séries temporelles, explicabilité et déploiement conteneurisé.",
+      "features": [
+        "Détection d'anomalies avec un ensemble PyTorch et Isolation Forest",
+        "Prédiction de la durée de vie restante (RUL) avec un régresseur XGBoost",
+        "Variables de séries temporelles : statistiques glissantes, moyenne mobile exponentielle et variables retardées",
+        "Explications SHAP en temps réel des facteurs de risque de panne",
+        "Application FastAPI et Streamlit conteneurisée avec Docker"
+      ],
+      "technical_value": "Associer un détecteur non supervisé et un régresseur supervisé couvre à la fois les défauts inattendus et la dégradation progressive, et SHAP rend le score de risque de panne exploitable par une équipe de maintenance.",
+      "results": []
+    }
+  },
+  {
+    "slug": "healthcare-mlops-platform",
+    "icon": "bi-heart-pulse",
+    "repo": "",
+    "demo": "",
+    "paper": "",
+    "tech": ["Python", "SQL", "XGBoost", "Random Forest", "MLflow", "DVC", "FastAPI", "Pydantic", "Gradio", "Docker", "Kubernetes", "AWS EKS", "GitHub Actions"],
+    "en": {
+      "title": "Healthcare AI Platform: Prediction and MLOps",
+      "tagline": "End-to-end design for predicting high-risk patient visits and insurance claim outcomes, built around reproducible MLOps.",
+      "problem": "Hospitals and insurers need to anticipate which patient visits are high-risk and whether claims will be paid, pending or rejected. A model alone is not enough: it has to be tracked, versioned, served and monitored.",
+      "contribution": "Designed the platform architecture and its MLOps workflow, from SQL analytics and feature engineering to model serving, monitoring and cloud deployment.",
+      "features": [
+        "SQL analytics and feature engineering",
+        "Logistic Regression, Random Forest and XGBoost models",
+        "Experiment tracking with MLflow and data versioning with DVC",
+        "FastAPI and Pydantic serving layer with a Gradio demo",
+        "Drift detection based on the Population Stability Index (PSI)",
+        "Docker images, AWS ECR and EKS with Kubernetes, and GitHub Actions CI/CD"
+      ],
+      "technical_value": "Covers the operational side of machine learning (reproducibility, versioned data, a model registry, monitoring and cloud deployment), which is what turns a notebook into a service.",
+      "results": []
+    },
+    "fr": {
+      "title": "Plateforme IA pour la santé : prédiction et MLOps",
+      "tagline": "Conception de bout en bout pour prédire les visites de patients à haut risque et l'issue des demandes de remboursement, autour d'un MLOps reproductible.",
+      "problem": "Hôpitaux et assureurs doivent anticiper quelles visites présentent un risque élevé et si les demandes de remboursement seront payées, en attente ou rejetées. Un modèle seul ne suffit pas : il doit être suivi, versionné, servi et surveillé.",
+      "contribution": "J'ai conçu l'architecture de la plateforme et son workflow MLOps, de l'analyse SQL et de l'ingénierie des variables jusqu'au service du modèle, à la surveillance et au déploiement cloud.",
+      "features": [
+        "Analyses SQL et ingénierie des variables",
+        "Modèles de régression logistique, Random Forest et XGBoost",
+        "Suivi d'expériences avec MLflow et versionnage des données avec DVC",
+        "Couche de service FastAPI et Pydantic avec une démo Gradio",
+        "Détection de dérive fondée sur le Population Stability Index (PSI)",
+        "Images Docker, AWS ECR et EKS avec Kubernetes, et CI/CD avec GitHub Actions"
+      ],
+      "technical_value": "Couvre la partie opérationnelle du machine learning (reproductibilité, données versionnées, registre de modèles, surveillance et déploiement cloud), celle qui transforme un notebook en service.",
+      "results": []
+    }
+  },
+  {
+    "slug": "tuberculosis-detection",
+    "icon": "bi-lungs",
+    "repo": "https://github.com/gafarcorp/-early-detection-of-tuberculosis",
+    "demo": "",
+    "paper": "",
+    "tech": ["Python", "Deep Learning", "CNN", "Medical imaging"],
+    "en": {
+      "title": "Early Tuberculosis Detection from Chest X-rays",
+      "tagline": "A deep learning classifier that labels chest X-ray images as Normal or Tuberculosis-positive.",
+      "problem": "Tuberculosis is treatable when it is caught early, but screening relies on specialists reading chest X-rays. A classifier can support faster and more consistent first-line screening.",
+      "contribution": "Implemented the convolutional neural network pipeline that classifies chest X-ray images into two classes.",
+      "features": [
+        "Convolutional neural network (CNN) for image classification",
+        "Binary output: Normal or Tuberculosis-positive",
+        "Applied deep learning in a healthcare setting"
+      ],
+      "technical_value": "Applies deep learning to a high-stakes healthcare problem, where the cost of a missed case matters as much as overall accuracy.",
+      "results": []
+    },
+    "fr": {
+      "title": "Détection précoce de la tuberculose sur radiographies thoraciques",
+      "tagline": "Un classifieur de deep learning qui étiquette les radiographies thoraciques comme Normales ou Positives à la tuberculose.",
+      "problem": "La tuberculose se soigne lorsqu'elle est détectée tôt, mais le dépistage repose sur des spécialistes qui lisent les radiographies. Un classifieur peut soutenir un dépistage de première intention plus rapide et plus homogène.",
+      "contribution": "J'ai implémenté la chaîne à base de réseau de neurones convolutif qui classe les radiographies thoraciques en deux catégories.",
+      "features": [
+        "Réseau de neurones convolutif (CNN) pour la classification d'images",
+        "Sortie binaire : Normal ou Positif à la tuberculose",
+        "Deep learning appliqué au domaine de la santé"
+      ],
+      "technical_value": "Applique le deep learning à un problème de santé à fort enjeu, où le coût d'un cas manqué compte autant que la précision globale.",
+      "results": []
+    }
+  },
+  {
+    "slug": "video-intrusion-detection",
+    "icon": "bi-camera-video",
+    "repo": "",
+    "demo": "https://lnkd.in/p/dZNRQJ4H",
+    "paper": "",
+    "tech": ["Python", "OpenCV", "NumPy", "scikit-learn", "Matplotlib", "SVM", "Optical flow"],
+    "en": {
+      "title": "Video Intrusion Detection with Classical Computer Vision",
+      "tagline": "Detects suspicious movement in video by combining motion analysis with an SVM classifier.",
+      "problem": "Camera feeds are tedious to watch by eye. This pipeline flags suspicious movement and possible intrusions automatically from video frames.",
+      "contribution": "Built the full pipeline: foreground extraction, motion features, classification and evaluation.",
+      "features": [
+        "Background subtraction with MOG2, followed by erosion, dilation and closing",
+        "Contour detection with bounding boxes",
+        "Dense optical flow (Farneback)",
+        "Five engineered features: mean flow magnitude, flow variance, foreground blob area, blob count and dominant movement direction",
+        "SVM classifier with an RBF kernel, evaluated with accuracy, precision, recall, F1-score and AUC-ROC"
+      ],
+      "technical_value": "A lightweight and interpretable approach: each of the five features has a clear physical meaning, which makes the classifier easier to debug than a black-box detector. Deep detectors such as YOLOv8 with DeepSORT tracking are a possible next step.",
+      "results": []
+    },
+    "fr": {
+      "title": "Détection d'intrusion vidéo par vision par ordinateur classique",
+      "tagline": "Détecte les mouvements suspects dans une vidéo en combinant analyse du mouvement et classifieur SVM.",
+      "problem": "Surveiller des flux de caméras à l'œil est fastidieux. Cette chaîne signale automatiquement les mouvements suspects et les intrusions possibles à partir des images vidéo.",
+      "contribution": "J'ai réalisé toute la chaîne : extraction du premier plan, variables de mouvement, classification et évaluation.",
+      "features": [
+        "Soustraction d'arrière-plan avec MOG2, puis érosion, dilatation et fermeture morphologique",
+        "Détection de contours avec boîtes englobantes",
+        "Flux optique dense (Farneback)",
+        "Cinq variables construites : amplitude moyenne du flux, variance du flux, surface du premier plan, nombre de régions et direction dominante du mouvement",
+        "Classifieur SVM à noyau RBF, évalué par l'exactitude, la précision, le rappel, le F1-score et l'AUC-ROC"
+      ],
+      "technical_value": "Une approche légère et interprétable : chacune des cinq variables a une signification physique claire, ce qui rend le classifieur plus facile à déboguer qu'un détecteur opaque. Des détecteurs profonds comme YOLOv8 avec suivi DeepSORT sont une suite possible.",
+      "results": []
+    }
+  },
+  {
+    "slug": "safecross-child-safety",
+    "icon": "bi-people",
+    "repo": "",
+    "demo": "",
+    "paper": "https://zenodo.org/records/20342455",
+    "tech": ["Multimodal AI", "Transformers", "Computer vision", "Acoustic analysis", "Research"],
+    "en": {
+      "title": "SafeCross: Cross-Platform Child Safety Framework",
+      "tagline": "A multimodal AI framework that detects online threats to children across games and social apps. Research paper.",
+      "problem": "Children move between games, social networks and chat apps, while protections are fragmented platform by platform, so harmful interactions can slip through when a conversation moves elsewhere.",
+      "contribution": "First-listed author of the paper presenting SafeCross, co-written with Karakamukkala Ashraf, Hani Mouhammed N. and Dr. I. Bremnavas.",
+      "features": [
+        "Transformer-based text analytics for messages",
+        "Computer vision for image content",
+        "Acoustic analysis for voice chat",
+        "Centralized parental-control dashboard",
+        "Real-time threat detection and intervention across platforms"
+      ],
+      "technical_value": "Multimodal detection combined with a single dashboard addresses the fragmentation of per-platform parental controls, which is the core gap the paper identifies.",
+      "results": [
+        "Reported by the authors in the paper: 39.8% less effort for parents to manage controls",
+        "Reported by the authors in the paper: 67% of cross-platform threats detected that single-platform solutions would have missed"
+      ]
+    },
+    "fr": {
+      "title": "SafeCross : un cadre de protection des enfants entre plateformes",
+      "tagline": "Un cadre d'IA multimodale qui détecte les menaces en ligne visant les enfants à travers jeux et applications sociales. Article de recherche.",
+      "problem": "Les enfants passent d'un jeu à un réseau social ou à une messagerie, alors que les protections sont fragmentées plateforme par plateforme : des échanges dangereux peuvent passer inaperçus quand la conversation change d'application.",
+      "contribution": "Premier auteur cité de l'article qui présente SafeCross, rédigé avec Karakamukkala Ashraf, Hani Mouhammed N. et Dr I. Bremnavas.",
+      "features": [
+        "Analyse de texte par transformers pour les messages",
+        "Vision par ordinateur pour les images",
+        "Analyse acoustique pour le chat vocal",
+        "Tableau de bord centralisé de contrôle parental",
+        "Détection et intervention en temps réel sur plusieurs plateformes"
+      ],
+      "technical_value": "La détection multimodale associée à un tableau de bord unique répond à la fragmentation des contrôles parentaux propres à chaque plateforme, qui est le manque principal identifié par l'article.",
+      "results": [
+        "Résultat rapporté par les auteurs dans l'article : 39,8 % d'effort en moins pour les parents dans la gestion des contrôles",
+        "Résultat rapporté par les auteurs dans l'article : 67 % des menaces entre plateformes détectées, que des solutions limitées à une seule plateforme auraient manquées"
+      ]
+    }
+  }
+]

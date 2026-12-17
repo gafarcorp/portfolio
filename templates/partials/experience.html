@@ -1,0 +1,65 @@
+<section class="section section--alt" id="experience" aria-labelledby="experience-title">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__kicker">{{ t('experience.kicker') }}</p>
+      <h2 id="experience-title">{{ t('experience.title') }}</h2>
+    </header>
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <h3 class="h5 block-title">{{ t('experience.work_title') }}</h3>
+        <ol class="timeline list-unstyled">
+          {% for job in t('experience.items') %}
+          <li class="timeline__item reveal">
+            <p class="timeline__period">{{ job.period }}</p>
+            <h4 class="timeline__role">{{ job.role }}</h4>
+            <p class="timeline__org">{{ job.org }} · {{ job.location }}</p>
+            <ul class="timeline__bullets">
+              {% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}
+            </ul>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+
+      <div class="col-lg-5">
+        <h3 class="h5 block-title">{{ t('experience.education_title') }}</h3>
+        <ol class="timeline list-unstyled">
+          {% for edu in t('experience.education') %}
+          <li class="timeline__item reveal">
+            <p class="timeline__period">{{ edu.period }}</p>
+            <h4 class="timeline__role">{{ edu.degree }}</h4>
+            <p class="timeline__org">{{ edu.school }} · {{ edu.location }}</p>
+          </li>
+          {% endfor %}
+        </ol>
+
+        <h3 class="h5 block-title mt-5">{{ t('experience.certs_title') }}</h3>
+        <ul class="cert-list list-unstyled reveal">
+          {% for cert in t('experience.certs') %}
+          <li>
+            <span class="cert-list__name">{{ cert.name }}</span>
+            <span class="cert-list__meta">{{ cert.issuer }}{% if cert.date %} · {{ cert.date }}{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+
+        {% set pub = t('experience.publication') %}
+        <h3 class="h5 block-title mt-5">{{ t('experience.publication_title') }}</h3>
+        <div class="card-soft pub reveal">
+          <p class="pub__title">{{ pub.title }}</p>
+          <p class="pub__meta">{{ pub.authors }}<br>{{ pub.venue }}</p>
+          <p class="pub__meta">{{ pub.doi_label }}: {{ site.paper_doi }}</p>
+          <a class="link-brand" href="{{ site.paper_url }}" target="_blank" rel="noopener noreferrer">{{ pub.link }} <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+
+        <h3 class="h5 block-title mt-5">{{ t('experience.events_title') }}</h3>
+        {% for event in t('experience.events') %}
+        <div class="card-soft pub reveal">
+          <p class="pub__title">{{ event.name }}</p>
+          <p class="pub__meta mb-0">{{ event.detail }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

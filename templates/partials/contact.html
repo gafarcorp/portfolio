@@ -1,0 +1,73 @@
+<section class="section section--alt" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="section__kicker">{{ t('contact.kicker') }}</p>
+      <h2 id="contact-title">{{ t('contact.title') }}</h2>
+      <p class="section__sub">{{ t('contact.intro') }}</p>
+    </header>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <ul class="contact-list list-unstyled">
+          <li><i class="bi bi-envelope" aria-hidden="true"></i><div><span class="contact-list__label">{{ t('contact.email') }}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
+          <li><i class="bi bi-linkedin" aria-hidden="true"></i><div><span class="contact-list__label">{{ t('contact.linkedin') }}</span><a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">linkedin.com/in/abdougafar-badanaegougnon</a></div></li>
+          <li><i class="bi bi-github" aria-hidden="true"></i><div><span class="contact-list__label">{{ t('contact.github') }}</span><a href="{{ site.github }}" target="_blank" rel="noopener noreferrer">github.com/gafarcorp</a></div></li>
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i><div><span class="contact-list__label">{{ t('about.facts.0.label') }}</span><span>{{ site.location }}</span></div></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        {% for category, message in get_flashed_messages(with_categories=true) %}
+        <div class="alert alert-{{ category }}" role="alert">{{ message }}</div>
+        {% endfor %}
+
+        <form class="contact-form card-soft" method="post" action="{{ url_for('main.contact') }}" novalidate>
+          {{ form.hidden_tag() }}
+          <div class="hp" aria-hidden="true">
+            <label for="fax">Fax</label>
+            <input type="text" id="fax" name="fax" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="name">{{ t('contact.form.name') }}</label>
+              <input class="form-control{% if form_errors.name %} is-invalid{% endif %}" type="text" id="name" name="name"
+                     value="{{ form.name.data or '' }}" maxlength="100" autocomplete="name" required
+                     {% if form_errors.name %}aria-describedby="name-error"{% endif %}>
+              {% for e in form_errors.name %}<div class="invalid-feedback d-block" id="name-error">{{ e }}</div>{% endfor %}
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="email">{{ t('contact.form.email') }}</label>
+              <input class="form-control{% if form_errors.email %} is-invalid{% endif %}" type="email" id="email" name="email"
+                     value="{{ form.email.data or '' }}" maxlength="254" autocomplete="email" required
+                     {% if form_errors.email %}aria-describedby="email-error"{% endif %}>
+              {% for e in form_errors.email %}<div class="invalid-feedback d-block" id="email-error">{{ e }}</div>{% endfor %}
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="topic">{{ t('contact.form.topic') }}</label>
+              <select class="form-select{% if form_errors.topic %} is-invalid{% endif %}" id="topic" name="topic" required>
+                {% for code, label in topics %}
+                <option value="{{ code }}"{% if form.topic.data == code %} selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+              </select>
+              {% for e in form_errors.topic %}<div class="invalid-feedback d-block">{{ e }}</div>{% endfor %}
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">{{ t('contact.form.message') }}</label>
+              <textarea class="form-control{% if form_errors.message %} is-invalid{% endif %}" id="message" name="message"
+                        rows="6" minlength="10" maxlength="3000" required
+                        {% if form_errors.message %}aria-describedby="message-error"{% endif %}>{{ form.message.data or '' }}</textarea>
+              {% for e in form_errors.message %}<div class="invalid-feedback d-block" id="message-error">{{ e }}</div>{% endfor %}
+            </div>
+            {% for e in form_errors.csrf_token %}
+            <div class="col-12"><div class="invalid-feedback d-block">{{ e }}</div></div>
+            {% endfor %}
+            <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+              <button class="btn btn-brand" type="submit" data-sending="{{ t('contact.form.sending') }}">{{ t('contact.form.send') }}</button>
+              <small class="text-muted-soft">{{ t('contact.form.privacy') }}</small>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

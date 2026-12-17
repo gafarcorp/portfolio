@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect width="1200" height="630" fill="#0d1116"/><rect x="0" y="0" width="14" height="630" fill="#4cc9bb"/>
+<circle cx="1010" cy="170" r="260" fill="#0f766e" opacity=".22"/><circle cx="1100" cy="520" r="170" fill="#4cc9bb" opacity=".12"/>
+<rect x="80" y="90" width="84" height="84" rx="20" fill="#4cc9bb"/>
+<text x="122" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#07201d">AB</text>
+<text x="80" y="300" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" fill="#e8ecf1">Abdougafar</text>
+<text x="80" y="385" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="800" fill="#4cc9bb">Badanaegougnon</text>
+<text x="80" y="465" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" fill="#e8ecf1">AI/ML Engineer | Python Developer</text>
+<text x="80" y="525" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#9aa5b5">NLP · Computer vision · MLOps</text></svg>

@@ -1,0 +1,40 @@
+{% from 'macros.html' import chips %}
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>{{ t('hero.status') }}</p>
+        <h1 class="hero__name" id="hero-title">
+          <span class="hero__first">{{ site.name.split(' ')[0] }}</span>
+          <span class="hero__last">{{ site.name.split(' ')[1:]|join(' ') }}</span>
+        </h1>
+        <p class="hero__role">{{ t('hero.role') }}</p>
+        <p class="hero__headline">{{ t('hero.headline') }}</p>
+        <p class="hero__intro">{{ t('hero.intro') }}</p>
+
+        <div class="hero__cta">
+          <a class="btn btn-brand" href="{{ url_for('main.home', _anchor='projects') }}">{{ t('hero.cta_projects') }} <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline-brand" href="{{ cv_url(lang) }}"><i class="bi bi-download" aria-hidden="true"></i> {{ t('hero.cta_cv') }}</a>
+          <a class="btn btn-ghost" href="{{ url_for('main.home', _anchor='contact') }}">{{ t('hero.cta_contact') }}</a>
+        </div>
+
+        <ul class="hero__links list-unstyled">
+          <li><a href="{{ site.github }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t('hero.github') }}"><i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+          <li><a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ t('hero.linkedin') }}"><i class="bi bi-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+          <li><a href="mailto:{{ site.email }}"><i class="bi bi-envelope" aria-hidden="true"></i><span>{{ site.email }}</span></a></li>
+        </ul>
+
+        <div class="hero__stack" aria-label="{{ t('hero.stack_label') }}">
+          {{ chips(site.hero_stack) }}
+        </div>
+      </div>
+
+      <div class="col-lg-5 order-1 order-lg-2">
+        <figure class="portrait mx-auto">
+          <img src="{{ url_for('static', filename=profile_image, v=asset_v) }}" width="480" height="600"
+               alt="{{ t('hero.photo_alt') }}" decoding="async" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
